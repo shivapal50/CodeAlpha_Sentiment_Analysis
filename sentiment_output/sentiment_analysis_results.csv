@@ -1,0 +1,46 @@
+review_id,review_text,category,rating,reviewer,textblob_polarity,textblob_subjectivity,textblob_sentiment,vader_compound,vader_pos,vader_neg,vader_neu,vader_sentiment,combined_sentiment
+1,This product is absolutely amazing! Best purchase I've ever made.,Clothing,1,User_1,0.8,0.6,Positive,0.8615,0.517,0.0,0.483,Positive,Positive
+2,I love this product! It exceeded all my expectations.,Books,2,User_2,0.5,0.6,Positive,0.6369,0.344,0.0,0.656,Positive,Positive
+3,Excellent quality and very durable. Highly recommend!,Books,2,User_3,0.4533333333333333,0.6133333333333334,Positive,0.7755,0.575,0.0,0.425,Positive,Positive
+4,This is a game changer! Works perfectly and looks great.,Electronics,3,User_4,0.4666666666666666,0.7166666666666667,Positive,0.8519,0.509,0.0,0.491,Positive,Positive
+5,Fantastic product! Customer service was also very helpful.,Clothing,3,User_5,0.30000000000000004,0.6,Positive,0.7713,0.527,0.0,0.473,Positive,Positive
+6,Best investment ever! My life has become so much easier.,Clothing,5,User_6,0.6,0.25,Positive,0.8062,0.476,0.0,0.524,Positive,Positive
+7,Absolutely love it! Will definitely buy again.,Electronics,4,User_7,0.25,0.55,Positive,0.8016,0.59,0.0,0.41,Positive,Positive
+8,Perfect! Exactly what I was looking for.,Books,1,User_8,0.625,0.625,Positive,0.5719,0.381,0.0,0.619,Positive,Positive
+9,Great value for money. Highly satisfied with the purchase.,Electronics,3,User_9,0.65,0.875,Positive,0.8622,0.615,0.0,0.385,Positive,Positive
+10,Outstanding product! Exceeded all expectations.,Books,2,User_10,0.5,0.875,Positive,0.6124,0.5,0.0,0.5,Positive,Positive
+11,Love it! The quality is top-notch.,Home & Kitchen,5,User_11,0.5,0.6,Positive,0.6369,0.457,0.0,0.543,Positive,Positive
+12,"Excellent product, very happy with my purchase.",Home & Kitchen,5,User_12,1.0,1.0,Positive,0.8268,0.606,0.0,0.394,Positive,Positive
+13,This is the best product in its category. Highly impressed!,Electronics,4,User_13,1.0,0.65,Positive,0.8221,0.487,0.0,0.513,Positive,Positive
+14,Works like a charm! Highly recommend to everyone.,Clothing,1,User_14,0.16,0.54,Positive,0.7902,0.615,0.0,0.385,Positive,Positive
+15,Incredible value! Best decision I made.,Home & Kitchen,5,User_15,0.95,0.6,Positive,0.8004,0.642,0.0,0.358,Positive,Positive
+16,Terrible product! Stopped working after a week.,Electronics,2,User_16,-1.0,1.0,Negative,-0.6124,0.0,0.5,0.5,Negative,Negative
+17,Very disappointing. Poor quality and bad customer service.,Electronics,4,User_17,-0.6266666666666666,0.7255555555555554,Negative,-0.8852,0.0,0.675,0.325,Negative,Negative
+18,Waste of money. Would not recommend to anyone.,Clothing,3,User_18,-0.2,0.0,Negative,-0.6007,0.0,0.45,0.55,Negative,Negative
+19,Horrible experience! The product broke within days.,Electronics,5,User_19,-1.0,1.0,Negative,-0.743,0.0,0.558,0.442,Negative,Negative
+20,Not worth the price. Very cheap quality material.,Home & Kitchen,4,User_20,0.185,0.505,Positive,-0.1695,0.0,0.192,0.808,Negative,Mixed
+21,I regret buying this. It's completely useless.,Home & Kitchen,5,User_21,-0.5,0.2,Negative,-0.7089,0.0,0.541,0.459,Negative,Negative
+22,Worst product ever! Do not buy this.,Electronics,2,User_22,-1.0,1.0,Negative,-0.6249,0.0,0.406,0.594,Negative,Negative
+23,Very poor quality. It fell apart in no time.,Electronics,3,User_23,-0.52,0.78,Negative,-0.6801,0.0,0.444,0.556,Negative,Negative
+24,Disappointed! Not as described at all.,Toys,2,User_24,-0.75,0.75,Negative,-0.4767,0.0,0.383,0.617,Negative,Negative
+25,Complete waste of time and money.,Toys,5,User_25,-0.05,0.2,Neutral,-0.4215,0.0,0.359,0.641,Negative,Neutral
+26,Terrible customer support and poor product quality.,Home & Kitchen,3,User_26,-0.7,0.8,Negative,-0.5423,0.209,0.481,0.31,Negative,Negative
+27,Don't waste your money on this garbage.,Home & Kitchen,3,User_27,-0.2,0.0,Negative,0.3252,0.28,0.0,0.72,Positive,Mixed
+28,Very dissatisfied with the quality and performance.,Books,3,User_28,0.2,0.3,Positive,-0.4391,0.0,0.325,0.675,Negative,Mixed
+29,False advertising! Doesn't work as claimed.,Books,3,User_29,-0.4000000000000001,0.6,Negative,0.0,0.0,0.0,1.0,Neutral,Neutral
+30,Horrible quality! Avoid at all costs.,Books,5,User_30,-1.0,1.0,Negative,-0.6908,0.0,0.588,0.412,Negative,Negative
+31,"It's okay, nothing special. Works fine.",Books,1,User_31,0.42460317460317465,0.5238095238095238,Positive,-0.2382,0.217,0.44,0.343,Negative,Mixed
+32,Average product. Gets the job done.,Electronics,1,User_32,-0.15,0.39999999999999997,Negative,0.0,0.0,0.0,1.0,Neutral,Neutral
+33,"Not bad, not great. Middle of the road.",Home & Kitchen,5,User_33,-0.0166666666666667,0.47222222222222215,Neutral,0.6754,0.48,0.0,0.52,Positive,Neutral
+34,Decent product for the price. Nothing extraordinary.,Books,4,User_34,0.25,0.8333333333333333,Positive,0.0,0.0,0.0,1.0,Neutral,Neutral
+35,"It works as expected, nothing more.",Books,1,User_35,0.2,0.45,Positive,0.0,0.0,0.0,1.0,Neutral,Neutral
+36,Good but not great. Satisfied but not impressed.,Books,1,User_36,0.07499999999999998,0.8375,Neutral,-0.8696,0.117,0.644,0.239,Negative,Neutral
+37,Fair quality. Does what it says.,Home & Kitchen,2,User_37,0.7,0.9,Positive,0.3182,0.315,0.0,0.685,Positive,Positive
+38,"Not worth the hype, but it's acceptable.",Clothing,3,User_38,-0.15,0.1,Negative,0.3853,0.318,0.144,0.539,Positive,Mixed
+39,It's alright. I'm neither happy nor disappointed.,Home & Kitchen,3,User_39,0.025000000000000022,0.875,Neutral,-0.485,0.179,0.462,0.359,Negative,Neutral
+40,Standard product. Does the job adequately.,Electronics,5,User_40,0.16666666666666666,0.16666666666666666,Positive,0.0,0.0,0.0,1.0,Neutral,Neutral
+41,"Basic product, works fine for basic needs.",Electronics,2,User_41,0.1388888888888889,0.25,Positive,0.2023,0.231,0.0,0.769,Positive,Positive
+42,Fair product for the price point.,Electronics,3,User_42,0.7,0.9,Positive,0.3182,0.315,0.0,0.685,Positive,Positive
+43,"It's decent, but I've seen better.",Books,5,User_43,0.3333333333333333,0.5833333333333333,Positive,0.5927,0.435,0.0,0.565,Positive,Positive
+44,"Not impressive, but not terrible either.",Home & Kitchen,3,User_44,0.0,1.0,Neutral,0.357,0.363,0.202,0.436,Positive,Neutral
+45,"Average performance, average quality.",Books,4,User_45,-0.15,0.39999999999999997,Negative,0.0,0.0,0.0,1.0,Neutral,Neutral
